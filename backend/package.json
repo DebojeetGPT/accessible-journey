@@ -1,0 +1,12 @@
+{
+  "name": "accessible-journey-backend",
+  "version": "1.0.0",
+  "description": "Backend API for the Accessible Journey tourism planner prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

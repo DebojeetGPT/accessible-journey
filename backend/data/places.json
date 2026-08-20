@@ -1,0 +1,92 @@
+[
+  {
+    "id": "jubilee-park",
+    "name": "Jubilee Park",
+    "type": "Park & Gardens",
+    "features": {
+      "mobility": ["Step-free paths", "Wheelchair loan at Gate 2"],
+      "visual": ["Tactile guide ropes near fountain"],
+      "hearing": [],
+      "cognitive": ["Quiet zones after 5 PM"],
+      "age": ["Benches every 150m", "Golf-cart shuttle"]
+    },
+    "baseConfidence": 88,
+    "corroboration": 6,
+    "crowd": "Low",
+    "weather": "Clear till 1 PM",
+    "assistance": "Wheelchair loan, staff on request",
+    "bestTime": "10:00-11:30 AM - lowest crowd, staff desk fully open, shade along the main path."
+  },
+  {
+    "id": "tsz-zoo",
+    "name": "Tata Steel Zoological Park",
+    "type": "Zoo",
+    "features": {
+      "mobility": ["Paved loop, one incline near aviary"],
+      "visual": ["Audio guide points at 4 enclosures"],
+      "hearing": ["Visual alert boards at feeding shows"],
+      "cognitive": [],
+      "age": ["Rest pavilions every enclosure cluster"]
+    },
+    "baseConfidence": 74,
+    "corroboration": 3,
+    "crowd": "Medium",
+    "weather": "Humid, shaded paths recommended",
+    "assistance": "Wheelchair rental counter near entrance",
+    "bestTime": "8:30-10:00 AM - before school groups arrive, cooler for the incline near the aviary."
+  },
+  {
+    "id": "dimna-lake",
+    "name": "Dimna Lake Viewpoint",
+    "type": "Lakefront",
+    "features": {
+      "mobility": ["Step-free viewing deck"],
+      "visual": [],
+      "hearing": [],
+      "cognitive": ["Low-stimulation, open space"],
+      "age": ["Seating with backrests"]
+    },
+    "baseConfidence": 63,
+    "corroboration": 2,
+    "crowd": "Low",
+    "weather": "Breezy, no shade after 11 AM",
+    "assistance": "No on-site staff - carry water",
+    "bestTime": "7:00-9:00 AM - cool, uncrowded, best light for the viewing deck."
+  },
+  {
+    "id": "russi-modi",
+    "name": "Russi Modi Centre for Excellence",
+    "type": "Cultural Centre",
+    "features": {
+      "mobility": ["Elevator to all 3 floors"],
+      "visual": ["Braille signage in main hall"],
+      "hearing": ["Hearing loop in auditorium"],
+      "cognitive": ["Guided tours kept under 45 min"],
+      "age": ["Seating in every gallery"]
+    },
+    "baseConfidence": 91,
+    "corroboration": 8,
+    "crowd": "Low",
+    "weather": "Indoors - weather-independent",
+    "assistance": "Sign language interpreter with 24h notice",
+    "bestTime": "11:00 AM-1:00 PM - interpreter roster confirmed, galleries uncrowded."
+  },
+  {
+    "id": "jrs",
+    "name": "Jamshedpur Railway Station",
+    "type": "Transit Hub",
+    "features": {
+      "mobility": ["Ramp + elevator to all platforms"],
+      "visual": ["Tactile paving to platform 1-3 only"],
+      "hearing": ["Visual departure boards"],
+      "cognitive": [],
+      "age": ["Wheelchair-assist porters on request"]
+    },
+    "baseConfidence": 69,
+    "corroboration": 4,
+    "crowd": "High",
+    "weather": "Covered platforms",
+    "assistance": "Porter assist counter, book 30 min ahead",
+    "bestTime": "Avoid 5:30-7:30 PM - evening commuter crush strains the single working elevator."
+  }
+]
